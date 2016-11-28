@@ -1,4 +1,3 @@
-# iOS p12推送证书设置指南
 ## 创建应用程序ID
 
 * 登陆 [iOS Dev Center](https://developer.apple.com/devcenter/ios/index.action) 选择进入iOS Provisioning Portal。  
