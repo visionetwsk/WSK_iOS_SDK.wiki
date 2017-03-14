@@ -68,6 +68,8 @@
 ![WSK_SDK_iOS](https://raw.githubusercontent.com/visionetwsk/Resource/master/image/wsk0.png)
 
 * 如果还没有添加手机端渠道，需要添加该类型渠道,在左边菜单选择 配置 -> 渠道管理 -> 添加消息渠道 进入添加渠道页面
+> 如果已经添加手机渠道，则忽略创建渠道的步骤，直接进入添加App的操作   
+
 ![WSK_SDK_iOS](https://raw.githubusercontent.com/visionetwsk/Resource/master/image/wsk1.png)
 
 * 选择手机渠道  
@@ -76,7 +78,7 @@
 * 填写渠道名称，以及其他配置信息，完成添加手机渠道操作  
 ![WSK_SDK_iOS](https://raw.githubusercontent.com/visionetwsk/Resource/master/image/wsk3.png)
 
-* 在左边菜单选择 配置 -> App Sdk设置 -> 添加一个新APP，进入APP添加和证书上传页面  
+* 添加一个新APP, 在左边菜单选择 配置 -> App Sdk设置 -> 选择刚才创建的手机渠道 -> 添加一个新APP，进入APP添加和证书上传页面  
 ![WSK_SDK_iOS](https://raw.githubusercontent.com/visionetwsk/Resource/master/image/wsk4.png)
 
 * 选择iOS 平台，填写APP名称、Bundle ID，上传相应APP的P12证书。
