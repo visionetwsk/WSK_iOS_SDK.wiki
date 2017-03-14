@@ -1,4 +1,4 @@
-在 微上客管理 Portal 上，针对某应用程序，上传上面步骤得到 .p12 证书文件。这是 iOS SDK 能够接收到苹果推送消息的必要步骤。
+在 微上客 Portal 上，针对某应用程序，上传上面步骤得到 .p12 证书文件。这是 iOS SDK 能够接收到苹果推送消息的必要步骤。
 
 * 登录微上客 Portal   
 ![WSK_SDK_iOS](https://raw.githubusercontent.com/visionetwsk/Resource/master/image/wsk0.png)
